@@ -1,0 +1,9 @@
+{
+  "what": "A generative psytrance firmware, from dark psy to hi-tech. A kick, a rolling FM bass, percussion, a repeating line and an atmosphere play by themselves in eight worlds. Steer with four macro knobs and mutes; throw one-shot sounds or play sixteen effects on the keys. AUTO PLAY plays a whole set.",
+  "author": "hacha",
+  "kinds": ["synth"],
+  "play": "https://hacha.github.io/rhinotiger/emu/",
+  "cheat": "https://hacha.github.io/rhinotiger/manual/",
+  "image": "app/docs/img/screen-logo.png",
+  "color": "#ff4fc8"
+}
